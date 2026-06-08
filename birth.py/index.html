@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Ayooedd day</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+</head>
+
+<body>
+
+<!-- ================= PIN SCREEN ================= -->
+<div class="pin-screen"
+     id="pinScreen">
+
+    <div class="pin-box">
+
+        <h1>🔒 Secret Access 🔒</h1>
+
+        <p>Masukkan PIN</p>
+
+        <div id="displayPin">
+            ----
+        </div>
+
+        <div class="pin-buttons">
+
+            <button onclick="tambahPin('1')">
+                1
+            </button>
+
+            <button onclick="tambahPin('2')">
+                2
+            </button>
+
+            <button onclick="tambahPin('3')">
+                3
+            </button>
+
+            <button onclick="tambahPin('4')">
+                4
+            </button>
+
+            <button onclick="tambahPin('5')">
+                5
+            </button>
+
+            <button onclick="tambahPin('6')">
+                6
+            </button>
+
+            <button onclick="tambahPin('7')">
+                7
+            </button>
+
+            <button onclick="tambahPin('8')">
+                8
+            </button>
+
+            <button onclick="tambahPin('9')">
+                9
+            </button>
+
+            <button onclick="hapusPin()">
+                ⌫
+            </button>
+
+            <button onclick="tambahPin('0')">
+                0
+            </button>
+
+            <button onclick="cekPin()">
+                ✔
+            </button>
+
+        </div>
+
+        <p id="errorPin"></p>
+
+    </div>
+
+</div>
+
+<!-- ================= OPENING ================= -->
+<div class="opening"
+     id="opening">
+
+    <div class="floating-photos">
+
+        <img src="foto4.jpeg"
+             class="float1">
+
+        <img src="foto7.jpeg"
+             class="float2">
+
+        <img src="foto3.jpeg"
+             class="float3">
+
+        <img src="foto5.jpeg"
+             class="float4">
+
+        <img src="foto4.jpeg"
+             class="float5">
+
+    </div>
+
+    <div class="card">
+
+        <h2 class="color1">
+            🎉 HABEDEE TELLLL 🎉
+        </h2>
+
+        <img src="foto1.jpeg">
+
+        <h3 class="color2">
+            wkwkwkwwkwk
+        </h3>
+        
+
+        <p>
+            
+        </p>
+
+        <button onclick="bukaHalamanBuku()">
+
+            clickkk
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ================= BOOK ================= -->
+<div class="book-page"
+     id="bookPage">
+
+    <button class="prev"
+            onclick="kembaliOpening()">
+
+        ❮
+
+    </button>
+
+    <button class="next"
+            onclick="bukaPhotobooth()">
+
+        ❯
+
+    </button>
+
+    <div class="book">
+
+        <div class="cover"
+             onclick="bukaBuku()">
+
+            <h1>📖</h1>
+
+            <h2>
+                Open 
+            </h2>
+
+        </div>
+
+        <div class="inside">
+
+            <h1>   </h1>
+
+            <p>
+             HBD GATELKUU
+Semoga panjang umur, sehat selalu, dilancarkan rezekinya, semoga lulus kumlot, dan semua yang kamu usahakan bisa tercapai dengan lancar AAMIIN.
+ra espek berawal dari plirik-plirik trs iseng ngajak main eh malah bisa sedeket ini sampai sekarang wkwkwk. makasii yh selama ini dah jadi temenku yg selalu ada. maaf nek selama ini aku gateli, nyebelin, sering ganggu, sering bikin emosi wkwkwk.
+emm ak gtw kita bakal terus temenan sampe kpn, fase people come and go i pasti ada, tapiii ak berharap kita ga pernah go, ga asing satu sama lain sampai kapanpun, ojo bosen ro aku tell.....
+            </p>
+
+            <button onclick="bukaPhotobooth()">
+
+                Next
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= PHOTOBOOTH ================= -->
+<div class="photobooth-page"
+     id="photoboothPage">
+
+    <button class="prev"
+            onclick="kembaliBuku()">
+
+        ❮
+
+    </button>
+
+    <h1>
+         Birthday Photobooth 
+    </h1>
+
+    <div class="camera-box">
+
+        <video id="camera"
+               autoplay
+               playsinline>
+        </video>
+
+        <div id="timerText">
+            15
+        </div>
+
+    </div>
+
+    <div class="photo-buttons">
+
+        <button onclick="switchCamera()">
+
+            🔄 Switch Camera
+
+        </button>
+
+        <button onclick="takePhoto()">
+
+            Take Photo 📸
+
+        </button>
+
+    </div>
+
+    <p id="photoCount">
+
+        Foto: 0 / 3
+
+    </p>
+
+    <canvas id="canvas"
+            style="display:none;">
+    </canvas>
+
+    <!-- PHOTO STRIP -->
+    <div id="photoStrip"
+         class="photo-strip">
+    </div>
+
+
+
+    <button id="retakeBtn"
+        style="display:none;"
+        onclick="retakePhotos()">
+
+    Retake 🔄
+
+</button>
+    <!-- SAVE -->
+    <button id="saveBtn"
+            style="display:none;">
+
+        Save Memory 
+
+    </button>
+
+    <!-- LANJUT VIDEO -->
+    <button id="nextVideoBtn"
+            style="display:none;"
+            onclick="bukaVideo()">
+
+        Continue 
+
+    </button>
+
+</div>
+
+<!-- ================= VIDEO ================= -->
+<div class="video-page"
+     id="videoPage">
+
+    <button class="prev"
+            onclick="kembaliPhotobooth()">
+
+        ❮
+
+    </button>
+
+    <video id="birthdayVideo"
+           controls
+           playsinline>
+
+        <source src="vidio.mp4"
+                type="video/mp4">
+
+    </video>
+
+    <button onclick="selesaiWebsite()">
+
+        next
+
+    </button>
+
+</div>
+
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
